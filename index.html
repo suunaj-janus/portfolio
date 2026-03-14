@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#" onclick="showSection('home')">Home</a></li>
+            <li><a href="#" onclick="showSection('projects')">My Projects</a></li>
+            <li><a href="#" onclick="showSection('about')">About Me</a></li>
+            <li><a href="#" onclick="showSection('contact')">Contacts</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+
+<section id="home" class="active">
+    <h2>Home</h2>
+    <p>Greetings! Welcome to my portfolio website.</p>
+    <p>This website showcases a bit of information about me, some of the school projects I did, and how to contact me!</p>
+    <p> Feel free to navigate through the sections above to know more about me.</p>
+</section>
+
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <img src="images/art_app.png" alt="Project 1">
+        <h3>Art Imitation</h3>
+        <p>We were assigned to imitate an art piece of our choice.</p>
+    </div>
+
+    <div class="project">
+        <img src="images/arduino.png" alt="Project 2">
+        <h3>Arduino</h3>
+        <p>A single documentary image that depicts us in the process of creating our Arduino Robot.</p>
+    </div>
+
+    <div class="project">
+        <img src="images/emp_canvas.jpg" alt="Project 3">
+        <h3>Entreprenuer Canvas</h3>
+        <p>A Canvas that is an Empathy Map for entrepreneurs.</p>
+    </div>
+
+</section>
+
+<section id="about">
+
+<h1 class="about-title">About Me</h1>
+
+<img src="images/grumez_selfie.jpg" alt="My Photo" class="about-img">
+
+<div class="about-details">
+
+<p><strong>Name:</strong> Vincent O. Grumez</p>
+<p><strong>Age:</strong> 19</p>
+<p> <strong>Birthdate:</strong> April 5, 2006</p>
+<p><strong>Address:</strong> Purok-5, Diatagon, Lianga, Surigao Del Sur</p>
+<p><strong>Elementary:</strong> Diatagon Barangay Central Elementary School</p>
+<p><strong>High School:</strong> Diatagon Catholic High School, Inc.</p>
+<p><strong>University:</strong> North Eastern Mindanao State University: Lianga Campus</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+    <h2>Contacts</h2>
+
+    <p>Email: grumezvincent@gmail.com</p>
+    <p>Facebook: facebook.com/janus.0405</p>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
